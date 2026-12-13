@@ -1,7 +1,7 @@
 # Upstream reports
 
 Issues filed with the scored linters from corpus v1 results: three misses and one false
-positive. State read on 2026-11-21. The scorecard stays on monte-neo 0.54.0; v1's results are
+positive. State read on 2026-12-13. The scorecard stays on monte-neo 0.54.0; v1's results are
 frozen, so the two fixes below do not change them.
 
 | Project | Issue | Filed | Finding | State |

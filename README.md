@@ -3,6 +3,8 @@
 [![License: MIT](https://img.shields.io/badge/license-MIT-blue.svg)](LICENSE)
 [![Python 3.12+](https://img.shields.io/badge/python-3.12%2B-blue.svg)](pyproject.toml)
 
+> **Status: Completed / Frozen.** This corpus and linter scorecard study is complete and frozen; no further runs are planned.
+
 A seeded corpus of look-ahead leaks in backtest code. Each leaky script is paired with a
 clean twin that differs only by the minimal fix, and every label is checked by a causality
 oracle rather than taken from the template. The repository also scores seven static leakage
